@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dream UI</string>
+    <string name="channel_service_name">Dream UI Guard</string>
+    <string name="channel_service_desc">Keeps custom themes applied in background</string>
+    <string name="notification_service_title">Dream UI is active</string>
+    <string name="notification_service_desc">Keeping your themes applied</string>
+</resources>

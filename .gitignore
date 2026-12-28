@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+.kotlin/
+build/
+**/build/
+local.properties
+*.log
+
+# Android / APK
+*.apk
+*.aab
+*.jks
+*.keystore
+captures/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
